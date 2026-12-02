@@ -1,0 +1,5 @@
+{
+  "name": "agent-npcs",
+  "owner": { "name": "AfiyeddinMemmedov" },
+  "plugins": [{ "name": "agent-npcs", "source": "./" }]
+}

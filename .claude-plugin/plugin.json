@@ -1,0 +1,6 @@
+{
+  "name": "agent-npcs",
+  "version": "0.1.0",
+  "description": "Agentləri (subagent-ləri) yanda canlı piksel-art NPC personajları kimi göstərən panel",
+  "types": "./types/index.d.ts"
+}
