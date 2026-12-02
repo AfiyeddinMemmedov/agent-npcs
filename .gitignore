@@ -1,0 +1,36 @@
+# Gizli açarlar və mühit dəyişənləri
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+secrets*.json
+
+# Asılılıqlar və build nəticələri
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Loglar
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Redaktor və əməliyyat sistemi faylları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code-un yerli ayarları
+.claude/settings.local.json
